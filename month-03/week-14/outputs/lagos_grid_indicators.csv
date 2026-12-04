@@ -1,0 +1,10 @@
+zone_name,area_name,area_km2,education_count,nearest_km,pct_beyond_1km,mean_ndvi,valid_ndvi_px,week12_overall_ndvi,week12_valid_pixels
+R1C1,Lagos Mainland,2.866,1,1.162,49.63,0.1359,1120,0.149,7890
+R1C2,Lagos Mainland,3.366,1,0.2,19.99,0.0713,771,0.149,7890
+R1C3,Lagos Mainland,0.2,0,1.079,100.0,0.0632,21,0.149,7890
+R2C1,Lagos Mainland,2.78,8,0.139,4.39,0.1399,90,0.149,7890
+R2C2,Lagos Mainland,3.942,9,0.08,3.72,0.13,3082,0.149,7890
+R2C3,Lagos Mainland,1.768,0,0.481,43.08,0.104,372,0.149,7890
+R3C1,Lagos Mainland,2.126,4,0.265,11.45,0.1648,218,0.149,7890
+R3C2,Lagos Mainland,3.508,5,0.54,7.52,0.2478,736,0.149,7890
+R3C3,Lagos Mainland,2.93,3,0.749,28.19,0.202,1480,0.149,7890

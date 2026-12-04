@@ -1,0 +1,10 @@
+2026-12-04 13:08:44,260 INFO Starting Lagos Mainland Week 14 pipeline
+2026-12-04 13:08:44,386 INFO Loaded 1 boundary feature(s), 31 education records, 1 joined-table row(s)
+2026-12-04 13:08:44,425 INFO Prepared 9 clipped grid polygons in EPSG:32631
+2026-12-04 13:08:44,533 INFO Computed five indicators for 9 grid cells
+2026-12-04 13:08:44,534 INFO Facility-count check passed: all 31 assigned once
+2026-12-04 13:08:44,535 INFO Percentage check passed: all values between 0 and 100
+2026-12-04 13:08:44,536 INFO NDVI check passed for all cells
+2026-12-04 13:08:44,537 INFO Checks finished
+2026-12-04 13:08:45,652 INFO Saved GeoPackage, CSV, and map PNG to C:\Users\user\Documents\geodev-lab-project\month-03\week-14\outputs
+2026-12-04 13:08:45,657 INFO Finished successfully in 1.40 seconds

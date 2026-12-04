@@ -182,3 +182,10 @@ This month, functions finally started to make sense to me because I can now see 
 
 
 - Week 13: Batch processing. my_batch.py processes Lagos Mainland education point CSV files in a folder, converts valid coordinates to GeoPackages and logs each run. [View Week 13 work](month-03/week-13/README.md).
+
+
+- Week 14: Pipeline. One command builds education counts, nearest distances, 1 km reach percentages and NDVI indicators for Lagos Mainland. [View Week 14 work](month-03/week-14/README.md).
+
+### Month 3 reflection
+
+This month, I learned how reusable Python functions can combine separate GIS analyses into one automated pipeline. Working with projected coordinate systems and validating results has become clearer to me. I still need more practice interpreting accessibility measures and raster data with missing pixels. My pipeline helps me understand differences in education-facility access and vegetation across Lagos Mainland.

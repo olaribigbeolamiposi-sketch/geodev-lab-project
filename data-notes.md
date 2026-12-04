@@ -189,3 +189,47 @@ excluded from GitHub.
 The repository contains Python scripts, PNG maps,
 CSV results, README files and this data documentation.
 
+
+## Week 14: Lagos Mainland Analysis Pipeline
+
+### Input datasets
+
+1. Lagos Mainland boundary
+   - File: lagos_mainland_analysis_ready.gpkg
+   - Layer: boundary_utm31n
+   - Source: Nigeria administrative boundaries (HDX)
+   - CRS: EPSG:32631
+
+2. Education facility points
+   - File: data/raw/education_points.csv
+   - Source: Prepared OpenStreetMap education records (HDX/HOT)
+   - Records: 31
+   - Coordinates: X and Y in EPSG:32631
+
+3. Week 12 zonal statistics
+   - File: month-03/week-12/my_zonal_stats.csv
+   - Source: My Week 12 Lagos Mainland NDVI analysis
+   - Overall mean NDVI: 0.149
+
+4. NDVI raster data
+   - Local file: data/processed/lagos_mainland_ndvi.tif
+   - Source: Landsat 8 Collection 2 Level-2
+   - Acquisition date: 17 January 2025
+   - Original GeoTIFF excluded from GitHub
+
+5. Portable NDVI source
+   - File: month-03/week-14/lagos_ndvi_source.npz
+   - Generated from my Week 12 NDVI raster
+   - Contains NDVI pixels and georeferencing
+   - Included in GitHub for reproducibility
+
+### Week 14 outputs
+
+The pipeline generates:
+- lagos_grid_indicators.gpkg
+- lagos_grid_indicators.csv
+- lagos_access_map.png
+- pipeline.log
+
+These outputs are stored in month-03/week-14/outputs/.
+
